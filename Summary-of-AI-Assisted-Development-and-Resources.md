@@ -63,6 +63,6 @@ Community contributions and example of Rules and MCP servers:
 
 ## Some feedback
 - The same model can generate different output using different AI agents. Agents are also updated often, so output can vary after updates.
-- Focus on having a proper rules and context setup first and have Agentic output working. Token optimization can be focused on later.
+- Focus on having a proper rules and context setup first and have Agentic output working, matching the project needs. Token optimization can be focused on later.
 - As the project grows by AI codes, or Agentic dev is applied on existing projects, agents become more trained on codebase context and will not generate random codes. Project convention and needs can be trained by rules and templates.
 
